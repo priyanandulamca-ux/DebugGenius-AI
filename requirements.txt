@@ -1,0 +1,8 @@
+streamlit
+streamlit-ace
+reportlab
+pandas
+numpy
+scikit-learn
+joblib
+matplotlib
